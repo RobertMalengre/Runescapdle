@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Runescapdle (MVP)</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <h1 class="title">Runescapdle <span class="badge">MVP</span></h1>
+      <p class="subtitle">Guess the quest of the day.</p>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="panel">
+      <div class="row">
+        <div class="inputWrap">
+          <label class="label" for="guessInput">Quest</label>
+          <input id="guessInput" class="input" autocomplete="off" placeholder="Start typing a quest name…" />
+          <div id="suggestions" class="suggestions hidden" role="listbox" aria-label="Quest suggestions"></div>
+        </div>
+
+        <button id="submitBtn" class="btn" disabled>Guess</button>
+      </div>
+
+      <div class="meta">
+        <div>Day: <span id="dayNum">—</span> (UTC)</div>
+        <div>Streak: <span id="streak">0</span></div>
+      </div>
+    </section>
+
+    <section class="gridWrap">
+      <div class="gridHeader">
+        <div class="gridHeader__cell">Difficulty</div>
+        <div class="gridHeader__cell">Length</div>
+        <div class="gridHeader__cell">Starting area</div>
+        <div class="gridHeader__cell">Release year</div>
+        <div class="gridHeader__cell">Name length</div>
+      </div>
+
+      <div id="grid" class="grid" aria-label="Guesses grid"></div>
+    </section>
+
+    <section class="panel panel--small">
+      <details>
+        <summary>Notes</summary>
+        <ul class="notes">
+          <li>Name length is computed from <strong>alphanumeric characters only</strong> (letters + digits). Spaces, punctuation, and symbols like “&amp;” are ignored.</li>
+          <li>The possible starting areas are: 
+            <strong>Falador, Lumbridge, Varrock, Ardougne, Draynor, Al Kharid, Taverley/Burthorpe, Gnome Stronghold, Karamja, Morytania, Rellekka & Islands, Keldagrim, Desert, Tirannwn, Kourend, Varlamore, Other</strong>.
+          </li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

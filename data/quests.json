@@ -1,0 +1,1782 @@
+[
+  {
+    "id": "black_knights_fortress",
+    "name": "Black Knights' Fortress",
+    "nameNorm": "black knights' fortress",
+    "difficulty": "Intermediate",
+    "length": "Very Short",
+    "startArea": "Falador",
+    "year": 2001,
+    "nameLen": 20
+  },
+  {
+    "id": "cook_s_assistant",
+    "name": "Cook's Assistant",
+    "nameNorm": "cook's assistant",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Lumbridge",
+    "year": 2001,
+    "nameLen": 14
+  },
+  {
+    "id": "demon_slayer",
+    "name": "Demon Slayer",
+    "nameNorm": "demon slayer",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Varrock",
+    "year": 2001,
+    "nameLen": 11
+  },
+  {
+    "id": "doric_s_quest",
+    "name": "Doric's Quest",
+    "nameNorm": "doric's quest",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Other",
+    "year": 2001,
+    "nameLen": 11
+  },
+  {
+    "id": "dragon_slayer_i",
+    "name": "Dragon Slayer I",
+    "nameNorm": "dragon slayer i",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Varrock",
+    "year": 2001,
+    "nameLen": 13
+  },
+  {
+    "id": "ernest_the_chicken",
+    "name": "Ernest the Chicken",
+    "nameNorm": "ernest the chicken",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Draynor",
+    "year": 2001,
+    "nameLen": 16
+  },
+  {
+    "id": "goblin_diplomacy",
+    "name": "Goblin Diplomacy",
+    "nameNorm": "goblin diplomacy",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Other",
+    "year": 2001,
+    "nameLen": 15
+  },
+  {
+    "id": "imp_catcher",
+    "name": "Imp Catcher",
+    "nameNorm": "imp catcher",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2001,
+    "nameLen": 10
+  },
+  {
+    "id": "the_knight_s_sword",
+    "name": "The Knight's Sword",
+    "nameNorm": "the knight's sword",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Falador",
+    "year": 2001,
+    "nameLen": 15
+  },
+  {
+    "id": "pirate_s_treasure",
+    "name": "Pirate's Treasure",
+    "nameNorm": "pirate's treasure",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Other",
+    "year": 2001,
+    "nameLen": 15
+  },
+  {
+    "id": "prince_ali_rescue",
+    "name": "Prince Ali Rescue",
+    "nameNorm": "prince ali rescue",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Al Kharid",
+    "year": 2001,
+    "nameLen": 15
+  },
+  {
+    "id": "the_restless_ghost",
+    "name": "The Restless Ghost",
+    "nameNorm": "the restless ghost",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Lumbridge",
+    "year": 2001,
+    "nameLen": 16
+  },
+  {
+    "id": "romeo_juliet",
+    "name": "Romeo & Juliet",
+    "nameNorm": "romeo & juliet",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Varrock",
+    "year": 2001,
+    "nameLen": 11
+  },
+  {
+    "id": "sheep_shearer",
+    "name": "Sheep Shearer",
+    "nameNorm": "sheep shearer",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Lumbridge",
+    "year": 2001,
+    "nameLen": 12
+  },
+  {
+    "id": "shield_of_arrav",
+    "name": "Shield of Arrav",
+    "nameNorm": "shield of arrav",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Varrock",
+    "year": 2001,
+    "nameLen": 13
+  },
+  {
+    "id": "vampyre_slayer",
+    "name": "Vampyre Slayer",
+    "nameNorm": "vampyre slayer",
+    "difficulty": "Intermediate",
+    "length": "Very Short",
+    "startArea": "Draynor",
+    "year": 2001,
+    "nameLen": 13
+  },
+  {
+    "id": "witch_s_potion",
+    "name": "Witch's Potion",
+    "nameNorm": "witch's potion",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Other",
+    "year": 2001,
+    "nameLen": 12
+  },
+  {
+    "id": "biohazard",
+    "name": "Biohazard",
+    "nameNorm": "biohazard",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Ardougne",
+    "year": 2002,
+    "nameLen": 9
+  },
+  {
+    "id": "clock_tower",
+    "name": "Clock Tower",
+    "nameNorm": "clock tower",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Ardougne",
+    "year": 2002,
+    "nameLen": 10
+  },
+  {
+    "id": "druidic_ritual",
+    "name": "Druidic Ritual",
+    "nameNorm": "druidic ritual",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Taverley/Burthorpe",
+    "year": 2002,
+    "nameLen": 13
+  },
+  {
+    "id": "family_crest",
+    "name": "Family Crest",
+    "nameNorm": "family crest",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Varrock",
+    "year": 2002,
+    "nameLen": 11
+  },
+  {
+    "id": "fight_arena",
+    "name": "Fight Arena",
+    "nameNorm": "fight arena",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2002,
+    "nameLen": 10
+  },
+  {
+    "id": "fishing_contest",
+    "name": "Fishing Contest",
+    "nameNorm": "fishing contest",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Taverley/Burthorpe",
+    "year": 2002,
+    "nameLen": 14
+  },
+  {
+    "id": "the_grand_tree",
+    "name": "The Grand Tree",
+    "nameNorm": "the grand tree",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Gnome Stronghold",
+    "year": 2002,
+    "nameLen": 12
+  },
+  {
+    "id": "hazeel_cult",
+    "name": "Hazeel Cult",
+    "nameNorm": "hazeel cult",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Ardougne",
+    "year": 2002,
+    "nameLen": 10
+  },
+  {
+    "id": "heroes_quest",
+    "name": "Heroes' Quest",
+    "nameNorm": "heroes' quest",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Taverley/Burthorpe",
+    "year": 2002,
+    "nameLen": 11
+  },
+  {
+    "id": "holy_grail",
+    "name": "Holy Grail",
+    "nameNorm": "holy grail",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2002,
+    "nameLen": 9
+  },
+  {
+    "id": "jungle_potion",
+    "name": "Jungle Potion",
+    "nameNorm": "jungle potion",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Karamja",
+    "year": 2002,
+    "nameLen": 12
+  },
+  {
+    "id": "lost_city",
+    "name": "Lost City",
+    "nameNorm": "lost city",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Lumbridge",
+    "year": 2002,
+    "nameLen": 8
+  },
+  {
+    "id": "merlin_s_crystal",
+    "name": "Merlin's Crystal",
+    "nameNorm": "merlin's crystal",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2002,
+    "nameLen": 14
+  },
+  {
+    "id": "monk_s_friend",
+    "name": "Monk's Friend",
+    "nameNorm": "monk's friend",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Ardougne",
+    "year": 2002,
+    "nameLen": 11
+  },
+  {
+    "id": "plague_city",
+    "name": "Plague City",
+    "nameNorm": "plague city",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Ardougne",
+    "year": 2002,
+    "nameLen": 10
+  },
+  {
+    "id": "scorpion_catcher",
+    "name": "Scorpion Catcher",
+    "nameNorm": "scorpion catcher",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2002,
+    "nameLen": 15
+  },
+  {
+    "id": "sea_slug",
+    "name": "Sea Slug",
+    "nameNorm": "sea slug",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2002,
+    "nameLen": 7
+  },
+  {
+    "id": "sheep_herder",
+    "name": "Sheep Herder",
+    "nameNorm": "sheep herder",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Ardougne",
+    "year": 2002,
+    "nameLen": 11
+  },
+  {
+    "id": "temple_of_ikov",
+    "name": "Temple of Ikov",
+    "nameNorm": "temple of ikov",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Ardougne",
+    "year": 2002,
+    "nameLen": 12
+  },
+  {
+    "id": "tree_gnome_village",
+    "name": "Tree Gnome Village",
+    "nameNorm": "tree gnome village",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2002,
+    "nameLen": 16
+  },
+  {
+    "id": "tribal_totem",
+    "name": "Tribal Totem",
+    "nameNorm": "tribal totem",
+    "difficulty": "Intermediate",
+    "length": "Very Short",
+    "startArea": "Karamja",
+    "year": 2002,
+    "nameLen": 11
+  },
+  {
+    "id": "waterfall_quest",
+    "name": "Waterfall Quest",
+    "nameNorm": "waterfall quest",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2002,
+    "nameLen": 14
+  },
+  {
+    "id": "witch_s_house",
+    "name": "Witch's House",
+    "nameNorm": "witch's house",
+    "difficulty": "Intermediate",
+    "length": "Very Short",
+    "startArea": "Taverley/Burthorpe",
+    "year": 2002,
+    "nameLen": 11
+  },
+  {
+    "id": "the_dig_site",
+    "name": "The Dig Site",
+    "nameNorm": "the dig site",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Other",
+    "year": 2003,
+    "nameLen": 10
+  },
+  {
+    "id": "dwarf_cannon",
+    "name": "Dwarf Cannon",
+    "nameNorm": "dwarf cannon",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2003,
+    "nameLen": 11
+  },
+  {
+    "id": "gertrude_s_cat",
+    "name": "Gertrude's Cat",
+    "nameNorm": "gertrude's cat",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Varrock",
+    "year": 2003,
+    "nameLen": 12
+  },
+  {
+    "id": "legends_quest",
+    "name": "Legends' Quest",
+    "nameNorm": "legends' quest",
+    "difficulty": "Master",
+    "length": "Long",
+    "startArea": "Other",
+    "year": 2003,
+    "nameLen": 12
+  },
+  {
+    "id": "murder_mystery",
+    "name": "Murder Mystery",
+    "nameNorm": "murder mystery",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2003,
+    "nameLen": 13
+  },
+  {
+    "id": "observatory_quest",
+    "name": "Observatory Quest",
+    "nameNorm": "observatory quest",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2003,
+    "nameLen": 16
+  },
+  {
+    "id": "shilo_village",
+    "name": "Shilo Village",
+    "nameNorm": "shilo village",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Karamja",
+    "year": 2003,
+    "nameLen": 12
+  },
+  {
+    "id": "the_tourist_trap",
+    "name": "The Tourist Trap",
+    "nameNorm": "the tourist trap",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Other",
+    "year": 2003,
+    "nameLen": 14
+  },
+  {
+    "id": "underground_pass",
+    "name": "Underground Pass",
+    "nameNorm": "underground pass",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "startArea": "Ardougne",
+    "year": 2003,
+    "nameLen": 15
+  },
+  {
+    "id": "watchtower",
+    "name": "Watchtower",
+    "nameNorm": "watchtower",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Other",
+    "year": 2003,
+    "nameLen": 10
+  },
+  {
+    "id": "big_chompy_bird_hunting",
+    "name": "Big Chompy Bird Hunting",
+    "nameNorm": "big chompy bird hunting",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2004,
+    "nameLen": 20
+  },
+  {
+    "id": "death_plateau",
+    "name": "Death Plateau",
+    "nameNorm": "death plateau",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Taverley/Burthorpe",
+    "year": 2004,
+    "nameLen": 12
+  },
+  {
+    "id": "eadgar_s_ruse",
+    "name": "Eadgar's Ruse",
+    "nameNorm": "eadgar's ruse",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Taverley/Burthorpe",
+    "year": 2004,
+    "nameLen": 11
+  },
+  {
+    "id": "elemental_workshop_i",
+    "name": "Elemental Workshop I",
+    "nameNorm": "elemental workshop i",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Other",
+    "year": 2004,
+    "nameLen": 18
+  },
+  {
+    "id": "the_fremennik_trials",
+    "name": "The Fremennik Trials",
+    "nameNorm": "the fremennik trials",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Rellekka & Islands",
+    "year": 2004,
+    "nameLen": 18
+  },
+  {
+    "id": "haunted_mine",
+    "name": "Haunted Mine",
+    "nameNorm": "haunted mine",
+    "difficulty": "Experienced",
+    "length": "Short",
+    "startArea": "Morytania",
+    "year": 2004,
+    "nameLen": 11
+  },
+  {
+    "id": "horror_from_the_deep",
+    "name": "Horror from the Deep",
+    "nameNorm": "horror from the deep",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2004,
+    "nameLen": 17
+  },
+  {
+    "id": "monkey_madness_i",
+    "name": "Monkey Madness I",
+    "nameNorm": "monkey madness i",
+    "difficulty": "Master",
+    "length": "Long",
+    "startArea": "Gnome Stronghold",
+    "year": 2004,
+    "nameLen": 14
+  },
+  {
+    "id": "nature_spirit",
+    "name": "Nature Spirit",
+    "nameNorm": "nature spirit",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Morytania",
+    "year": 2004,
+    "nameLen": 12
+  },
+  {
+    "id": "priest_in_peril",
+    "name": "Priest in Peril",
+    "nameNorm": "priest in peril",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Varrock",
+    "year": 2004,
+    "nameLen": 13
+  },
+  {
+    "id": "regicide",
+    "name": "Regicide",
+    "nameNorm": "regicide",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "startArea": "Ardougne",
+    "year": 2004,
+    "nameLen": 8
+  },
+  {
+    "id": "rune_mysteries",
+    "name": "Rune Mysteries",
+    "nameNorm": "rune mysteries",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Lumbridge",
+    "year": 2004,
+    "nameLen": 13
+  },
+  {
+    "id": "shades_of_mort_ton",
+    "name": "Shades of Mort'ton",
+    "nameNorm": "shades of mort'ton",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Morytania",
+    "year": 2004,
+    "nameLen": 15
+  },
+  {
+    "id": "tai_bwo_wannai_trio",
+    "name": "Tai Bwo Wannai Trio",
+    "nameNorm": "tai bwo wannai trio",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Karamja",
+    "year": 2004,
+    "nameLen": 16
+  },
+  {
+    "id": "throne_of_miscellania",
+    "name": "Throne of Miscellania",
+    "nameNorm": "throne of miscellania",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Rellekka & Islands",
+    "year": 2004,
+    "nameLen": 19
+  },
+  {
+    "id": "troll_stronghold",
+    "name": "Troll Stronghold",
+    "nameNorm": "troll stronghold",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Taverley/Burthorpe",
+    "year": 2004,
+    "nameLen": 15
+  },
+  {
+    "id": "between_a_rock",
+    "name": "Between a Rock...",
+    "nameNorm": "between a rock...",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Keldagrim",
+    "year": 2005,
+    "nameLen": 12
+  },
+  {
+    "id": "creature_of_fenkenstrain",
+    "name": "Creature of Fenkenstrain",
+    "nameNorm": "creature of fenkenstrain",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Morytania",
+    "year": 2005,
+    "nameLen": 22
+  },
+  {
+    "id": "desert_treasure_i",
+    "name": "Desert Treasure I",
+    "nameNorm": "desert treasure i",
+    "difficulty": "Master",
+    "length": "Long",
+    "startArea": "Desert",
+    "year": 2005,
+    "nameLen": 15
+  },
+  {
+    "id": "devious_minds",
+    "name": "Devious Minds",
+    "nameNorm": "devious minds",
+    "difficulty": "Experienced",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2005,
+    "nameLen": 12
+  },
+  {
+    "id": "the_feud",
+    "name": "The Feud",
+    "nameNorm": "the feud",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Desert",
+    "year": 2005,
+    "nameLen": 7
+  },
+  {
+    "id": "forgettable_tale",
+    "name": "Forgettable Tale...",
+    "nameNorm": "forgettable tale...",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "startArea": "Keldagrim",
+    "year": 2005,
+    "nameLen": 15
+  },
+  {
+    "id": "garden_of_tranquillity",
+    "name": "Garden of Tranquillity",
+    "nameNorm": "garden of tranquillity",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "startArea": "Varrock",
+    "year": 2005,
+    "nameLen": 20
+  },
+  {
+    "id": "ghosts_ahoy",
+    "name": "Ghosts Ahoy",
+    "nameNorm": "ghosts ahoy",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Morytania",
+    "year": 2005,
+    "nameLen": 10
+  },
+  {
+    "id": "the_giant_dwarf",
+    "name": "The Giant Dwarf",
+    "nameNorm": "the giant dwarf",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Keldagrim",
+    "year": 2005,
+    "nameLen": 13
+  },
+  {
+    "id": "the_golem",
+    "name": "The Golem",
+    "nameNorm": "the golem",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Desert",
+    "year": 2005,
+    "nameLen": 8
+  },
+  {
+    "id": "icthlarin_s_little_helper",
+    "name": "Icthlarin's Little Helper",
+    "nameNorm": "icthlarin's little helper",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Desert",
+    "year": 2005,
+    "nameLen": 22
+  },
+  {
+    "id": "in_search_of_the_myreque",
+    "name": "In Search of the Myreque",
+    "nameNorm": "in search of the myreque",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Morytania",
+    "year": 2005,
+    "nameLen": 20
+  },
+  {
+    "id": "the_lost_tribe",
+    "name": "The Lost Tribe",
+    "nameNorm": "the lost tribe",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Lumbridge",
+    "year": 2005,
+    "nameLen": 12
+  },
+  {
+    "id": "making_history",
+    "name": "Making History",
+    "nameNorm": "making history",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2005,
+    "nameLen": 13
+  },
+  {
+    "id": "mountain_daughter",
+    "name": "Mountain Daughter",
+    "nameNorm": "mountain daughter",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Other",
+    "year": 2005,
+    "nameLen": 16
+  },
+  {
+    "id": "mourning_s_end_part_i",
+    "name": "Mourning's End Part I",
+    "nameNorm": "mourning's end part i",
+    "difficulty": "Master",
+    "length": "Medium",
+    "startArea": "Tirannwn",
+    "year": 2005,
+    "nameLen": 17
+  },
+  {
+    "id": "mourning_s_end_part_ii",
+    "name": "Mourning's End Part II",
+    "nameNorm": "mourning's end part ii",
+    "difficulty": "Master",
+    "length": "Long",
+    "startArea": "Tirannwn",
+    "year": 2005,
+    "nameLen": 18
+  },
+  {
+    "id": "one_small_favour",
+    "name": "One Small Favour",
+    "nameNorm": "one small favour",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "startArea": "Karamja",
+    "year": 2005,
+    "nameLen": 14
+  },
+  {
+    "id": "ratcatchers",
+    "name": "Ratcatchers",
+    "nameNorm": "ratcatchers",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Varrock",
+    "year": 2005,
+    "nameLen": 11
+  },
+  {
+    "id": "recruitment_drive",
+    "name": "Recruitment Drive",
+    "nameNorm": "recruitment drive",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Falador",
+    "year": 2005,
+    "nameLen": 16
+  },
+  {
+    "id": "roving_elves",
+    "name": "Roving Elves",
+    "nameNorm": "roving elves",
+    "difficulty": "Experienced",
+    "length": "Short",
+    "startArea": "Tirannwn",
+    "year": 2005,
+    "nameLen": 11
+  },
+  {
+    "id": "rum_deal",
+    "name": "Rum Deal",
+    "nameNorm": "rum deal",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Morytania",
+    "year": 2005,
+    "nameLen": 7
+  },
+  {
+    "id": "shadow_of_the_storm",
+    "name": "Shadow of the Storm",
+    "nameNorm": "shadow of the storm",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Al Kharid",
+    "year": 2005,
+    "nameLen": 16
+  },
+  {
+    "id": "spirits_of_the_elid",
+    "name": "Spirits of the Elid",
+    "nameNorm": "spirits of the elid",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Desert",
+    "year": 2005,
+    "nameLen": 16
+  },
+  {
+    "id": "a_tail_of_two_cats",
+    "name": "A Tail of Two Cats",
+    "nameNorm": "a tail of two cats",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Taverley/Burthorpe",
+    "year": 2005,
+    "nameLen": 14
+  },
+  {
+    "id": "tears_of_guthix",
+    "name": "Tears of Guthix",
+    "nameNorm": "tears of guthix",
+    "difficulty": "Intermediate",
+    "length": "Very Short",
+    "startArea": "Lumbridge",
+    "year": 2005,
+    "nameLen": 13
+  },
+  {
+    "id": "troll_romance",
+    "name": "Troll Romance",
+    "nameNorm": "troll romance",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2005,
+    "nameLen": 12
+  },
+  {
+    "id": "wanted",
+    "name": "Wanted!",
+    "nameNorm": "wanted!",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Falador",
+    "year": 2005,
+    "nameLen": 6
+  },
+  {
+    "id": "zogre_flesh_eaters",
+    "name": "Zogre Flesh Eaters",
+    "nameNorm": "zogre flesh eaters",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2005,
+    "nameLen": 16
+  },
+  {
+    "id": "animal_magnetism",
+    "name": "Animal Magnetism",
+    "nameNorm": "animal magnetism",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Draynor",
+    "year": 2006,
+    "nameLen": 15
+  },
+  {
+    "id": "cabin_fever",
+    "name": "Cabin Fever",
+    "nameNorm": "cabin fever",
+    "difficulty": "Experienced",
+    "length": "Short",
+    "startArea": "Morytania",
+    "year": 2006,
+    "nameLen": 10
+  },
+  {
+    "id": "darkness_of_hallowvale",
+    "name": "Darkness of Hallowvale",
+    "nameNorm": "darkness of hallowvale",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "startArea": "Morytania",
+    "year": 2006,
+    "nameLen": 20
+  },
+  {
+    "id": "death_to_the_dorgeshuun",
+    "name": "Death to the Dorgeshuun",
+    "nameNorm": "death to the dorgeshuun",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Lumbridge",
+    "year": 2006,
+    "nameLen": 20
+  },
+  {
+    "id": "eagles_peak",
+    "name": "Eagles' Peak",
+    "nameNorm": "eagles' peak",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Ardougne",
+    "year": 2006,
+    "nameLen": 10
+  },
+  {
+    "id": "elemental_workshop_ii",
+    "name": "Elemental Workshop II",
+    "nameNorm": "elemental workshop ii",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2006,
+    "nameLen": 19
+  },
+  {
+    "id": "enakhra_s_lament",
+    "name": "Enakhra's Lament",
+    "nameNorm": "enakhra's lament",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Desert",
+    "year": 2006,
+    "nameLen": 14
+  },
+  {
+    "id": "enlightened_journey",
+    "name": "Enlightened Journey",
+    "nameNorm": "enlightened journey",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2006,
+    "nameLen": 18
+  },
+  {
+    "id": "the_eyes_of_glouphrie",
+    "name": "The Eyes of Glouphrie",
+    "nameNorm": "the eyes of glouphrie",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Other",
+    "year": 2006,
+    "nameLen": 18
+  },
+  {
+    "id": "fairytale_i_growing_pains",
+    "name": "Fairytale I - Growing Pains",
+    "nameNorm": "fairytale i - growing pains",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Draynor",
+    "year": 2006,
+    "nameLen": 22
+  },
+  {
+    "id": "fairytale_ii_cure_a_queen",
+    "name": "Fairytale II - Cure a Queen",
+    "nameNorm": "fairytale ii - cure a queen",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Other",
+    "year": 2006,
+    "nameLen": 21
+  },
+  {
+    "id": "the_hand_in_the_sand",
+    "name": "The Hand in the Sand",
+    "nameNorm": "the hand in the sand",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2006,
+    "nameLen": 16
+  },
+  {
+    "id": "in_aid_of_the_myreque",
+    "name": "In Aid of the Myreque",
+    "nameNorm": "in aid of the myreque",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Morytania",
+    "year": 2006,
+    "nameLen": 17
+  },
+  {
+    "id": "lunar_diplomacy",
+    "name": "Lunar Diplomacy",
+    "nameNorm": "lunar diplomacy",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "startArea": "Rellekka & Islands",
+    "year": 2006,
+    "nameLen": 14
+  },
+  {
+    "id": "my_arm_s_big_adventure",
+    "name": "My Arm's Big Adventure",
+    "nameNorm": "my arm's big adventure",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Other",
+    "year": 2006,
+    "nameLen": 18
+  },
+  {
+    "id": "rag_and_bone_man_i",
+    "name": "Rag and Bone Man I",
+    "nameNorm": "rag and bone man i",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2006,
+    "nameLen": 14
+  },
+  {
+    "id": "rag_and_bone_man_ii",
+    "name": "Rag and Bone Man II",
+    "nameNorm": "rag and bone man ii",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Other",
+    "year": 2006,
+    "nameLen": 15
+  },
+  {
+    "id": "royal_trouble",
+    "name": "Royal Trouble",
+    "nameNorm": "royal trouble",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Rellekka & Islands",
+    "year": 2006,
+    "nameLen": 12
+  },
+  {
+    "id": "the_slug_menace",
+    "name": "The Slug Menace",
+    "nameNorm": "the slug menace",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Falador",
+    "year": 2006,
+    "nameLen": 13
+  },
+  {
+    "id": "a_soul_s_bane",
+    "name": "A Soul's Bane",
+    "nameNorm": "a soul's bane",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Varrock",
+    "year": 2006,
+    "nameLen": 10
+  },
+  {
+    "id": "swan_song",
+    "name": "Swan Song",
+    "nameNorm": "swan song",
+    "difficulty": "Master",
+    "length": "Medium",
+    "startArea": "Other",
+    "year": 2006,
+    "nameLen": 8
+  },
+  {
+    "id": "another_slice_of_h_a_m",
+    "name": "Another Slice of H.A.M.",
+    "nameNorm": "another slice of h.a.m.",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Lumbridge",
+    "year": 2007,
+    "nameLen": 17
+  },
+  {
+    "id": "cold_war",
+    "name": "Cold War",
+    "nameNorm": "cold war",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Ardougne",
+    "year": 2007,
+    "nameLen": 7
+  },
+  {
+    "id": "contact",
+    "name": "Contact!",
+    "nameNorm": "contact!",
+    "difficulty": "Experienced",
+    "length": "Short",
+    "startArea": "Desert",
+    "year": 2007,
+    "nameLen": 7
+  },
+  {
+    "id": "dream_mentor",
+    "name": "Dream Mentor",
+    "nameNorm": "dream mentor",
+    "difficulty": "Master",
+    "length": "Medium",
+    "startArea": "Rellekka & Islands",
+    "year": 2007,
+    "nameLen": 11
+  },
+  {
+    "id": "the_fremennik_isles",
+    "name": "The Fremennik Isles",
+    "nameNorm": "the fremennik isles",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Rellekka & Islands",
+    "year": 2007,
+    "nameLen": 17
+  },
+  {
+    "id": "the_great_brain_robbery",
+    "name": "The Great Brain Robbery",
+    "nameNorm": "the great brain robbery",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Morytania",
+    "year": 2007,
+    "nameLen": 20
+  },
+  {
+    "id": "grim_tales",
+    "name": "Grim Tales",
+    "nameNorm": "grim tales",
+    "difficulty": "Master",
+    "length": "Medium",
+    "startArea": "Taverley/Burthorpe",
+    "year": 2007,
+    "nameLen": 9
+  },
+  {
+    "id": "king_s_ransom",
+    "name": "King's Ransom",
+    "nameNorm": "king's ransom",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Other",
+    "year": 2007,
+    "nameLen": 11
+  },
+  {
+    "id": "olaf_s_quest",
+    "name": "Olaf's Quest",
+    "nameNorm": "olaf's quest",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Rellekka & Islands",
+    "year": 2007,
+    "nameLen": 10
+  },
+  {
+    "id": "tower_of_life",
+    "name": "Tower of Life",
+    "nameNorm": "tower of life",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "startArea": "Ardougne",
+    "year": 2007,
+    "nameLen": 11
+  },
+  {
+    "id": "what_lies_below",
+    "name": "What Lies Below",
+    "nameNorm": "what lies below",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Varrock",
+    "year": 2007,
+    "nameLen": 13
+  },
+  {
+    "id": "monkey_madness_ii",
+    "name": "Monkey Madness II",
+    "nameNorm": "monkey madness ii",
+    "difficulty": "Grandmaster",
+    "length": "Very Long",
+    "startArea": "Other",
+    "year": 2016,
+    "nameLen": 15
+  },
+  {
+    "id": "bone_voyage",
+    "name": "Bone Voyage",
+    "nameNorm": "bone voyage",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2017,
+    "nameLen": 10
+  },
+  {
+    "id": "client_of_kourend",
+    "name": "Client of Kourend",
+    "nameNorm": "client of kourend",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Kourend",
+    "year": 2017,
+    "nameLen": 15
+  },
+  {
+    "id": "the_corsair_curse",
+    "name": "The Corsair Curse",
+    "nameNorm": "the corsair curse",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2017,
+    "nameLen": 15
+  },
+  {
+    "id": "the_depths_of_despair",
+    "name": "The Depths of Despair",
+    "nameNorm": "the depths of despair",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Kourend",
+    "year": 2017,
+    "nameLen": 18
+  },
+  {
+    "id": "misthalin_mystery",
+    "name": "Misthalin Mystery",
+    "nameNorm": "misthalin mystery",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Lumbridge",
+    "year": 2017,
+    "nameLen": 16
+  },
+  {
+    "id": "the_queen_of_thieves",
+    "name": "The Queen of Thieves",
+    "nameNorm": "the queen of thieves",
+    "difficulty": "Intermediate",
+    "length": "Very Short",
+    "startArea": "Kourend",
+    "year": 2017,
+    "nameLen": 17
+  },
+  {
+    "id": "dragon_slayer_ii",
+    "name": "Dragon Slayer II",
+    "nameNorm": "dragon slayer ii",
+    "difficulty": "Grandmaster",
+    "length": "Very Long",
+    "startArea": "Varrock",
+    "year": 2018,
+    "nameLen": 14
+  },
+  {
+    "id": "making_friends_with_my_arm",
+    "name": "Making Friends with My Arm",
+    "nameNorm": "making friends with my arm",
+    "difficulty": "Master",
+    "length": "Medium",
+    "startArea": "Other",
+    "year": 2018,
+    "nameLen": 22
+  },
+  {
+    "id": "tale_of_the_righteous",
+    "name": "Tale of the Righteous",
+    "nameNorm": "tale of the righteous",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Kourend",
+    "year": 2018,
+    "nameLen": 18
+  },
+  {
+    "id": "a_taste_of_hope",
+    "name": "A Taste of Hope",
+    "nameNorm": "a taste of hope",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Morytania",
+    "year": 2018,
+    "nameLen": 12
+  },
+  {
+    "id": "the_ascent_of_arceuus",
+    "name": "The Ascent of Arceuus",
+    "nameNorm": "the ascent of arceuus",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Kourend",
+    "year": 2019,
+    "nameLen": 18
+  },
+  {
+    "id": "the_forsaken_tower",
+    "name": "The Forsaken Tower",
+    "nameNorm": "the forsaken tower",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Kourend",
+    "year": 2019,
+    "nameLen": 16
+  },
+  {
+    "id": "the_fremennik_exiles",
+    "name": "The Fremennik Exiles",
+    "nameNorm": "the fremennik exiles",
+    "difficulty": "Master",
+    "length": "Medium",
+    "startArea": "Rellekka & Islands",
+    "year": 2019,
+    "nameLen": 18
+  },
+  {
+    "id": "song_of_the_elves",
+    "name": "Song of the Elves",
+    "nameNorm": "song of the elves",
+    "difficulty": "Grandmaster",
+    "length": "Very Long",
+    "startArea": "Ardougne",
+    "year": 2019,
+    "nameLen": 14
+  },
+  {
+    "id": "x_marks_the_spot",
+    "name": "X Marks the Spot",
+    "nameNorm": "x marks the spot",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Lumbridge",
+    "year": 2019,
+    "nameLen": 13
+  },
+  {
+    "id": "getting_ahead",
+    "name": "Getting Ahead",
+    "nameNorm": "getting ahead",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Gnome Stronghold",
+    "year": 2020,
+    "nameLen": 12
+  },
+  {
+    "id": "a_porcine_of_interest",
+    "name": "A Porcine of Interest",
+    "nameNorm": "a porcine of interest",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Draynor",
+    "year": 2020,
+    "nameLen": 18
+  },
+  {
+    "id": "sins_of_the_father",
+    "name": "Sins of the Father",
+    "nameNorm": "sins of the father",
+    "difficulty": "Master",
+    "length": "Long",
+    "startArea": "Morytania",
+    "year": 2020,
+    "nameLen": 15
+  },
+  {
+    "id": "below_ice_mountain",
+    "name": "Below Ice Mountain",
+    "nameNorm": "below ice mountain",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2021,
+    "nameLen": 16
+  },
+  {
+    "id": "a_kingdom_divided",
+    "name": "A Kingdom Divided",
+    "nameNorm": "a kingdom divided",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "startArea": "Kourend",
+    "year": 2021,
+    "nameLen": 15
+  },
+  {
+    "id": "a_night_at_the_theatre",
+    "name": "A Night at the Theatre",
+    "nameNorm": "a night at the theatre",
+    "difficulty": "Master",
+    "length": "Medium",
+    "startArea": "Morytania",
+    "year": 2021,
+    "nameLen": 18
+  },
+  {
+    "id": "beneath_cursed_sands",
+    "name": "Beneath Cursed Sands",
+    "nameNorm": "beneath cursed sands",
+    "difficulty": "Master",
+    "length": "Medium",
+    "startArea": "Al Kharid",
+    "year": 2022,
+    "nameLen": 18
+  },
+  {
+    "id": "the_garden_of_death",
+    "name": "The Garden of Death",
+    "nameNorm": "the garden of death",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Desert",
+    "year": 2022,
+    "nameLen": 16
+  },
+  {
+    "id": "land_of_the_goblins",
+    "name": "Land of the Goblins",
+    "nameNorm": "land of the goblins",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Other",
+    "year": 2022,
+    "nameLen": 16
+  },
+  {
+    "id": "sleeping_giants",
+    "name": "Sleeping Giants",
+    "nameNorm": "sleeping giants",
+    "difficulty": "Intermediate",
+    "length": "Very Short",
+    "startArea": "Desert",
+    "year": 2022,
+    "nameLen": 14
+  },
+  {
+    "id": "temple_of_the_eye",
+    "name": "Temple of the Eye",
+    "nameNorm": "temple of the eye",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2022,
+    "nameLen": 14
+  },
+  {
+    "id": "desert_treasure_ii_the_fallen_empire",
+    "name": "Desert Treasure II - The Fallen Empire",
+    "nameNorm": "desert treasure ii - the fallen empire",
+    "difficulty": "Grandmaster",
+    "length": "Very Long",
+    "startArea": "Varrock",
+    "year": 2023,
+    "nameLen": 31
+  },
+  {
+    "id": "the_path_of_glouphrie",
+    "name": "The Path of Glouphrie",
+    "nameNorm": "the path of glouphrie",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Other",
+    "year": 2023,
+    "nameLen": 18
+  },
+  {
+    "id": "secrets_of_the_north",
+    "name": "Secrets of the North",
+    "nameNorm": "secrets of the north",
+    "difficulty": "Master",
+    "length": "Medium",
+    "startArea": "Varrock",
+    "year": 2023,
+    "nameLen": 17
+  },
+  {
+    "id": "at_first_light",
+    "name": "At First Light",
+    "nameNorm": "at first light",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Varlamore",
+    "year": 2024,
+    "nameLen": 12
+  },
+  {
+    "id": "children_of_the_sun",
+    "name": "Children of the Sun",
+    "nameNorm": "children of the sun",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Varlamore",
+    "year": 2024,
+    "nameLen": 16
+  },
+  {
+    "id": "death_on_the_isle",
+    "name": "Death on the Isle",
+    "nameNorm": "death on the isle",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "startArea": "Varlamore",
+    "year": 2024,
+    "nameLen": 14
+  },
+  {
+    "id": "defender_of_varrock",
+    "name": "Defender of Varrock",
+    "nameNorm": "defender of varrock",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Varrock",
+    "year": 2024,
+    "nameLen": 17
+  },
+  {
+    "id": "ethically_acquired_antiquities",
+    "name": "Ethically Acquired Antiquities",
+    "nameNorm": "ethically acquired antiquities",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2024,
+    "nameLen": 28
+  },
+  {
+    "id": "the_heart_of_darkness",
+    "name": "The Heart of Darkness",
+    "nameNorm": "the heart of darkness",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Varlamore",
+    "year": 2024,
+    "nameLen": 18
+  },
+  {
+    "id": "meat_and_greet",
+    "name": "Meat and Greet",
+    "nameNorm": "meat and greet",
+    "difficulty": "Experienced",
+    "length": "Short",
+    "startArea": "Varlamore",
+    "year": 2024,
+    "nameLen": 12
+  },
+  {
+    "id": "perilous_moons",
+    "name": "Perilous Moons",
+    "nameNorm": "perilous moons",
+    "difficulty": "Master",
+    "length": "Medium",
+    "startArea": "Varlamore",
+    "year": 2024,
+    "nameLen": 13
+  },
+  {
+    "id": "the_ribbiting_tale_of_a_lily_pad_labour_dispute",
+    "name": "The Ribbiting Tale of a Lily Pad Labour Dispute",
+    "nameNorm": "the ribbiting tale of a lily pad labour dispute",
+    "difficulty": "Novice",
+    "length": "Very Short",
+    "startArea": "Lumbridge",
+    "year": 2024,
+    "nameLen": 39
+  },
+  {
+    "id": "the_curse_of_arrav",
+    "name": "The Curse of Arrav",
+    "nameNorm": "the curse of arrav",
+    "difficulty": "Master",
+    "length": "Medium",
+    "startArea": "Varrock",
+    "year": 2024,
+    "nameLen": 15
+  },
+  {
+    "id": "twilight_s_promise",
+    "name": "Twilight's Promise",
+    "nameNorm": "twilight's promise",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Varlamore",
+    "year": 2024,
+    "nameLen": 16
+  },
+  {
+    "id": "while_guthix_sleeps",
+    "name": "While Guthix Sleeps",
+    "nameNorm": "while guthix sleeps",
+    "difficulty": "Grandmaster",
+    "length": "Very Long",
+    "startArea": "Taverley/Burthorpe",
+    "year": 2024,
+    "nameLen": 17
+  },
+  {
+    "id": "current_affairs",
+    "name": "Current Affairs",
+    "nameNorm": "current affairs",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Varrock",
+    "year": 2025,
+    "nameLen": 14
+  },
+  {
+    "id": "pandemonium",
+    "name": "Pandemonium",
+    "nameNorm": "pandemonium",
+    "difficulty": "Novice",
+    "length": "Short",
+    "startArea": "Other",
+    "year": 2025,
+    "nameLen": 11
+  },
+  {
+    "id": "prying_times",
+    "name": "Prying Times",
+    "nameNorm": "prying times",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Varrock",
+    "year": 2025,
+    "nameLen": 11
+  },
+  {
+    "id": "scrambled",
+    "name": "Scrambled!",
+    "nameNorm": "scrambled!",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "startArea": "Varrock",
+    "year": 2025,
+    "nameLen": 9
+  },
+  {
+    "id": "shadows_of_custodia",
+    "name": "Shadows of Custodia",
+    "nameNorm": "shadows of custodia",
+    "difficulty": "Experienced",
+    "length": "Short",
+    "startArea": "Varlamore",
+    "year": 2025,
+    "nameLen": 17
+  },
+  {
+    "id": "the_final_dawn",
+    "name": "The Final Dawn",
+    "nameNorm": "the final dawn",
+    "difficulty": "Master",
+    "length": "Long",
+    "startArea": "Varlamore",
+    "year": 2025,
+    "nameLen": 12
+  },
+  {
+    "id": "troubled_tortugans",
+    "name": "Troubled Tortugans",
+    "nameNorm": "troubled tortugans",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "startArea": "Varlamore",
+    "year": 2025,
+    "nameLen": 17
+  },
+  {
+    "id": "the_blood_moon_rises",
+    "name": "The Blood Moon Rises",
+    "nameNorm": "the blood moon rises",
+    "difficulty": "Grandmaster",
+    "length": "Very Long",
+    "startArea": "Varlamore",
+    "year": 2026,
+    "nameLen": 17
+  },
+  {
+    "id": "the_ides_of_milk",
+    "name": "The Ides of Milk",
+    "nameNorm": "the ides of milk",
+    "difficulty": "|description =Lumbridge, the iconic city for all the fresh-faced arrivals and budding adventurers. Home to regular citizens of Gielinor, they chop the trees, work the fields, and tend to the animals of realm, except there has been a disturbance in the nearby cow pen and the steaks have never been higher! Distress runs through the herd and while they have always feared adventurers claiming their lives, a new threat has entered their domain bringing the beef...",
+    "length": "|requirements =",
+    "startArea": "Falador",
+    "year": 2026,
+    "nameLen": 13
+  }
+]
